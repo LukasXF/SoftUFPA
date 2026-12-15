@@ -21,6 +21,7 @@ autoria e encontra o documento pelo nome ou por qualquer trecho.
 ## Como executar
 
 **Versão publicada (Supabase + Vercel):** siga o passo a passo em [`PUBLICAR.md`](PUBLICAR.md).
+Endereço usado na apresentação: <https://sgdo-ufpa.vercel.app> (sai do ar depois dela).
 
 **No seu computador (reserva, funciona sem internet):** precisa apenas do **Python 3** (testado na 3.13).
 Não há nada para instalar.
@@ -65,7 +66,7 @@ Para repetir a demonstração: `/demo` → **Restaurar exemplos**.
 | `sgdo/dominio.py` | Domínio | Classes do diagrama de classes do P3 |
 | `sgdo/banco.py` | Dados | Conexão (SQLite ou PostgreSQL), esquema, gatilhos e transação |
 | `sgdo/dados.py` | Dados | Exemplos fictícios |
-| `tests/test_sgdo.py` | Testes | 26 testes automatizados (rodam nos dois bancos) |
+| `tests/test_sgdo.py` | Testes | 29 testes automatizados (rodam nos dois bancos) |
 
 ## Do requisito ao teste
 

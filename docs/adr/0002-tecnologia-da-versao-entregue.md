@@ -21,7 +21,7 @@ entre `Versao` e `LogAuditavel`) e implementá-la assim:
 - **Vercel** para publicar a aplicação a partir do repositório no GitHub.
 - **SQLite** como segundo destino do mesmo código, para uso offline e testes rápidos.
 
-A camada de dados esconde as diferenças entre os dois bancos. O domínio é o mesmo, e os 26 testes
+A camada de dados esconde as diferenças entre os dois bancos. O domínio é o mesmo, e os 29 testes
 rodam nos dois.
 
 ## Alternativa rejeitada

@@ -354,8 +354,7 @@ def criar_aplicacao(destino):
                 return [corpo]
             if not destino:
                 raise RuntimeError("Falta configurar a variável de ambiente DATABASE_URL "
-                                   "com o endereço do banco (Supabase). [caminho: %s]"
-                                   % ambiente.get("PATH_INFO"))
+                                   "com o endereço do banco (Supabase).")
             if not estado["pronto"]:
                 with trava:
                     if not estado["pronto"]:

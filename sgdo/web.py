@@ -348,9 +348,14 @@ def criar_aplicacao(destino):
 
     def aplicacao(ambiente, start_response):
         try:
+            if (ambiente.get("PATH_INFO") or "/") == "/saude":  # verificação de funcionamento, sem banco
+                corpo = b"ok"
+                start_response("200 OK", [("Content-Type", "text/plain"), ("Content-Length", "2")])
+                return [corpo]
             if not destino:
                 raise RuntimeError("Falta configurar a variável de ambiente DATABASE_URL "
-                                   "com o endereço do banco (Supabase).")
+                                   "com o endereço do banco (Supabase). [caminho: %s]"
+                                   % ambiente.get("PATH_INFO"))
             if not estado["pronto"]:
                 with trava:
                     if not estado["pronto"]:

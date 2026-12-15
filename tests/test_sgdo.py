@@ -307,10 +307,10 @@ class FluxoPelaWeb(Base):
 
 
 class EntradaDaVercel(Base):
-    def test_api_index_expoe_uma_aplicacao_wsgi_que_responde(self):
+    def test_index_expoe_uma_aplicacao_wsgi_que_responde(self):
         os.environ["DATABASE_URL"] = self.destino
         try:
-            spec = importlib.util.spec_from_file_location("api_index", os.path.join(RAIZ, "api", "index.py"))
+            spec = importlib.util.spec_from_file_location("api_index", os.path.join(RAIZ, "index.py"))
             modulo = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(modulo)
         finally:

@@ -1,8 +1,8 @@
-"""Entrada da Vercel: toda requisição chega aqui (ver vercel.json)."""
+"""Entrada da Vercel: o servidor encontra a variável 'app' neste arquivo."""
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from sgdo.web import criar_aplicacao  # noqa: E402
 

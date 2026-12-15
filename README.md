@@ -61,7 +61,7 @@ Para repetir a demonstração: `/demo` → **Restaurar exemplos**.
 | Arquivo | Camada | Conteúdo |
 |---|---|---|
 | `sgdo/telas.py`, `sgdo/estilo.py` | Apresentação | Páginas HTML e estilo |
-| `sgdo/web.py`, `api/index.py` | Apresentação | Rotas (aplicação WSGI) e entrada da Vercel |
+| `sgdo/web.py`, `index.py` | Apresentação | Rotas (aplicação WSGI) e entrada da Vercel |
 | `sgdo/dominio.py` | Domínio | Classes do diagrama de classes do P3 |
 | `sgdo/banco.py` | Dados | Conexão (SQLite ou PostgreSQL), esquema, gatilhos e transação |
 | `sgdo/dados.py` | Dados | Exemplos fictícios |

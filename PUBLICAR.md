@@ -5,8 +5,8 @@ Tempo estimado: 30 a 40 minutos. Se algo travar, use a versão local (`iniciar.b
 
 ## 1. Código no GitHub
 
-O repositório `LukasXF/SoftUFPA` precisa ter, **na raiz**, as pastas `api/`, `sgdo/`, `docs/`, `tests/` e os
-arquivos `vercel.json`, `requirements.txt` etc. Se ainda estiverem dentro de uma subpasta, mova-os.
+O repositório `LukasXF/SoftUFPA` precisa ter, **na raiz**, as pastas `sgdo/`, `docs/`, `tests/` e os
+arquivos `index.py`, `requirements.txt` etc. Se ainda estiverem dentro de uma subpasta, mova-os.
 
 ## 2. Banco no Supabase
 
@@ -42,7 +42,7 @@ Na primeira abertura o sistema cria as tabelas e os documentos de exemplo (pode 
 | "Falta configurar a variável DATABASE_URL" | Crie a variável (passo 3.3) e faça um **Redeploy**. |
 | Erro de senha ou "authentication failed" | Confira a senha no endereço; se tiver símbolos, redefina-a no Supabase (**Project Settings → Database**) com letras e números. |
 | Erro de conexão ou "network unreachable" | Você copiou o endereço direto. Use o **Transaction pooler** (passo 2.3). |
-| Página 404 ou tela em branco | Confira se `vercel.json` e a pasta `api/` estão na raiz do repositório. |
+| Página 404 ou tela em branco | Confira se `index.py` e a pasta `sgdo/` estão na raiz do repositório. Abra `/saude`: deve mostrar `ok`. |
 
 ## Antes de apresentar
 

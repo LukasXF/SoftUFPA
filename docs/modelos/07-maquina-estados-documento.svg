@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880.0" height="545.0" viewBox="0 0 880.0 545.0">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="440.0" y="19.0" font-family="Arial, Helvetica, sans-serif" font-size="11.0" fill="#1B365D" text-anchor="middle" font-weight="bold">Máquina de Estados — Entidade Central: Documento (atributo status: StatusDocumento)</text>
+<text x="440.0" y="33.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#B84A39" text-anchor="middle" font-weight="bold">Notação: evento [guarda] / ação   |   Inclui cancelamento, falha de auditoria e vencimento de prazo (relógio)</text>
+<ellipse cx="32.0" cy="128.0" rx="7.0" ry="7.0" fill="#1B365D" stroke="#1B365D" stroke-width="1.00"/>
+<rect x="134.0" y="102.0" width="152.0" height="52.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="210.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Em rascunho</text>
+<text x="210.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">minuta em edição (v1.x)</text>
+<rect x="406.0" y="102.0" width="152.0" height="52.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="482.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Em revisão</text>
+<text x="482.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">análise e Diff (Gestor)</text>
+<rect x="666.0" y="102.0" width="146.0" height="52.0" fill="#EDF7ED" stroke="#1E7E34" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="739.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Consolidado</text>
+<text x="739.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">Ativo no AcervoDigital</text>
+<rect x="274.0" y="248.0" width="166.0" height="52.0" fill="#FDEDEC" stroke="#B84A39" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="357.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Falha de auditoria</text>
+<text x="357.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">rollback de versão (UC-01 4a)</text>
+<rect x="666.0" y="248.0" width="146.0" height="52.0" fill="#EDF7ED" stroke="#1E7E34" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="739.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Publicado</text>
+<text x="739.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">ViaPublica anonimizada</text>
+<rect x="34.0" y="400.0" width="174.0" height="48.0" fill="#FEF9E7" stroke="#B7791F" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="121.0" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Arquivado por prazo</text>
+<text x="121.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">terminal (relógio &gt; 30 dias)</text>
+<rect x="304.0" y="400.0" width="154.0" height="48.0" fill="#F1F5F9" stroke="#475569" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="381.0" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Cancelado</text>
+<text x="381.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">terminal (descarte prévio)</text>
+<rect x="666.0" y="400.0" width="146.0" height="48.0" fill="#F1F5F9" stroke="#475569" stroke-width="1.50" rx="10.0" ry="10.0"/>
+<text x="739.0" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1A202C" text-anchor="middle" font-weight="bold">Revogado</text>
+<text x="739.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">terminal (histórico no acervo)</text>
+<ellipse cx="121.0" cy="476.0" rx="8.0" ry="8.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.30"/>
+<ellipse cx="121.0" cy="476.0" rx="4.5" ry="4.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.00"/>
+<ellipse cx="381.0" cy="476.0" rx="8.0" ry="8.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.30"/>
+<ellipse cx="381.0" cy="476.0" rx="4.5" ry="4.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.00"/>
+<ellipse cx="739.0" cy="476.0" rx="8.0" ry="8.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.30"/>
+<ellipse cx="739.0" cy="476.0" rx="4.5" ry="4.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.00"/>
+<line x1="121.0" y1="448.0" x2="121.0" y2="461.9" stroke="#1B365D" stroke-width="1.10"/>
+<polygon points="121.0,467.0 117.8,461.0 124.2,461.0" fill="#1B365D" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<line x1="381.0" y1="448.0" x2="381.0" y2="461.9" stroke="#1B365D" stroke-width="1.10"/>
+<polygon points="381.0,467.0 377.8,461.0 384.2,461.0" fill="#1B365D" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<line x1="739.0" y1="448.0" x2="739.0" y2="461.9" stroke="#1B365D" stroke-width="1.10"/>
+<polygon points="739.0,467.0 735.8,461.0 742.2,461.0" fill="#1B365D" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<line x1="39.0" y1="128.0" x2="127.2" y2="128.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="134.0,128.0 126.0,132.5 126.0,123.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="84.0" y="102.2" font-family="Arial, Helvetica, sans-serif" font-size="6.8" fill="#1B365D" text-anchor="middle">instanciarTemplate</text>
+<text x="84.0" y="109.8" font-family="Arial, Helvetica, sans-serif" font-size="6.8" fill="#1B365D" text-anchor="middle">[template.ativo]</text>
+<text x="84.0" y="117.4" font-family="Arial, Helvetica, sans-serif" font-size="6.8" fill="#1B365D" text-anchor="middle">/ gerar v1.0</text>
+<polyline points="174.0,102.0 174.0,68.0 246.0,68.0" fill="none" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<line x1="246.0" y1="68.0" x2="246.0" y2="96.5" stroke="#1B365D" stroke-width="1.10"/>
+<polygon points="246.0,102.0 242.7,95.5 249.3,95.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<rect x="73.5" y="49.6" width="245.0" height="12.7" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="196.0" y="57.3" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1B365D" text-anchor="middle">salvarMinuta [Assunto &amp;&amp; Destinatário] / gerarIncremento(), registrarLog()</text>
+<polyline points="446.0,102.0 446.0,68.0 518.0,68.0" fill="none" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<line x1="518.0" y1="68.0" x2="518.0" y2="96.5" stroke="#1B365D" stroke-width="1.10"/>
+<polygon points="518.0,102.0 514.7,95.5 521.3,95.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<rect x="389.3" y="49.6" width="213.4" height="12.7" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="496.0" y="57.3" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1B365D" text-anchor="middle">salvarMinuta [camposValidos] / gerarIncremento(), registrarLog()</text>
+<line x1="286.0" y1="118.0" x2="399.2" y2="118.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="406.0,118.0 398.0,122.5 398.0,113.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="346.0" y="111.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#1B365D" text-anchor="middle" font-weight="bold">iniciarRevisao [versoes &gt;= 1]</text>
+<line x1="406.0" y1="140.0" x2="292.8" y2="140.0" stroke="#334E68" stroke-width="1.10"/>
+<polygon points="286.0,140.0 294.0,135.5 294.0,144.5" fill="#334E68" stroke="#334E68" stroke-width="1.10" stroke-linejoin="round"/>
+<text x="346.0" y="152.0" font-family="Arial, Helvetica, sans-serif" font-size="6.9" fill="#334E68" text-anchor="middle">retomarRascunho [ajustes]</text>
+<line x1="558.0" y1="128.0" x2="659.2" y2="128.0" stroke="#1E7E34" stroke-width="1.30"/>
+<polygon points="666.0,128.0 658.0,132.5 658.0,123.5" fill="#1E7E34" stroke="#1E7E34" stroke-width="1.30" stroke-linejoin="round"/>
+<text x="612.0" y="100.2" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1E7E34" text-anchor="middle" font-weight="bold">consolidar</text>
+<text x="612.0" y="107.7" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1E7E34" text-anchor="middle" font-weight="bold">[camposValidos &amp;&amp; log]</text>
+<text x="612.0" y="115.2" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1E7E34" text-anchor="middle" font-weight="bold">/ congelar(), indexar()</text>
+<line x1="258.0" y1="154.0" x2="312.4" y2="242.2" stroke="#B84A39" stroke-width="1.20"/>
+<polygon points="316.0,248.0 308.0,243.6 315.6,238.8" fill="#B84A39" stroke="#B84A39" stroke-width="1.20" stroke-linejoin="round"/>
+<rect x="247.4" y="187.6" width="85.2" height="20.8" fill="#FFF5F5" stroke="#F5B7B1" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="290.0" y="195.2" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B84A39" text-anchor="middle">falharLog [erroAuditoria]</text>
+<text x="290.0" y="203.4" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B84A39" text-anchor="middle">/ reverterVersao()</text>
+<line x1="444.0" y1="154.0" x2="401.0" y2="241.9" stroke="#B84A39" stroke-width="1.20"/>
+<polygon points="398.0,248.0 397.5,238.8 405.6,242.8" fill="#B84A39" stroke="#B84A39" stroke-width="1.20" stroke-linejoin="round"/>
+<rect x="389.4" y="187.6" width="85.2" height="20.8" fill="#FFF5F5" stroke="#F5B7B1" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="432.0" y="195.2" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B84A39" text-anchor="middle">falharLog [erroAuditoria]</text>
+<text x="432.0" y="203.4" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B84A39" text-anchor="middle">/ marcarFalhaAuditoria()</text>
+<polyline points="274.0,274.0 214.0,274.0" fill="none" stroke="#1E7E34" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="4,2"/>
+<line x1="214.0" y1="274.0" x2="214.0" y2="159.5" stroke="#1E7E34" stroke-width="1.15" stroke-dasharray="4,2"/>
+<polygon points="214.0,154.0 217.3,160.5 210.7,160.5" fill="#1E7E34" stroke="#1E7E34" stroke-width="1.15" stroke-linejoin="round"/>
+<rect x="173.7" y="221.7" width="80.5" height="20.5" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="214.0" y="229.3" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1E7E34" text-anchor="middle">retomarRascunho</text>
+<text x="214.0" y="237.3" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#1E7E34" text-anchor="middle">[auditoriaRestabelecida]</text>
+<polyline points="148.0,154.0 92.0,154.0" fill="none" stroke="#B7791F" stroke-width="1.25" stroke-linejoin="round"/>
+<line x1="92.0" y1="154.0" x2="92.0" y2="393.2" stroke="#B7791F" stroke-width="1.25"/>
+<polygon points="92.0,400.0 87.5,392.0 96.5,392.0" fill="#B7791F" stroke="#B7791F" stroke-width="1.25" stroke-linejoin="round"/>
+<rect x="50.9" y="295.5" width="82.2" height="29.0" fill="#FEF9E7" stroke="#B7791F" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="92.0" y="303.1" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B7791F" text-anchor="middle">prazoInatividadeVence</text>
+<text x="92.0" y="311.3" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B7791F" text-anchor="middle">[diasSemAlteracao &gt; 30]</text>
+<text x="92.0" y="319.5" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B7791F" text-anchor="middle">(Relógio NTP)</text>
+<polyline points="542.0,154.0 542.0,366.0 170.0,366.0" fill="none" stroke="#B7791F" stroke-width="1.05" stroke-linejoin="round" stroke-dasharray="5,3"/>
+<line x1="170.0" y1="366.0" x2="170.0" y2="393.2" stroke="#B7791F" stroke-width="1.05" stroke-dasharray="5,3"/>
+<polygon points="170.0,400.0 165.5,392.0 174.5,392.0" fill="#B7791F" stroke="#B7791F" stroke-width="1.05" stroke-linejoin="round"/>
+<rect x="472.5" y="341.7" width="139.1" height="12.6" fill="#FEF9E7" stroke="#B7791F" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="542.0" y="349.3" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#B7791F" text-anchor="middle">prazoInatividadeVence [&gt; 30 dias] (Relógio)</text>
+<polyline points="156.0,154.0 156.0,336.0 324.0,336.0" fill="none" stroke="#475569" stroke-width="1.05" stroke-linejoin="round"/>
+<line x1="324.0" y1="336.0" x2="324.0" y2="393.2" stroke="#475569" stroke-width="1.05"/>
+<polygon points="324.0,400.0 319.5,392.0 328.5,392.0" fill="#475569" stroke="#475569" stroke-width="1.05" stroke-linejoin="round"/>
+<line x1="378.0" y1="300.0" x2="378.0" y2="393.2" stroke="#475569" stroke-width="1.15"/>
+<polygon points="378.0,400.0 373.5,392.0 382.5,392.0" fill="#475569" stroke="#475569" stroke-width="1.15" stroke-linejoin="round"/>
+<polyline points="506.0,154.0 506.0,316.0 432.0,316.0" fill="none" stroke="#475569" stroke-width="1.05" stroke-linejoin="round"/>
+<line x1="432.0" y1="316.0" x2="432.0" y2="393.2" stroke="#475569" stroke-width="1.05"/>
+<polygon points="432.0,400.0 427.5,392.0 436.5,392.0" fill="#475569" stroke="#475569" stroke-width="1.05" stroke-linejoin="round"/>
+<rect x="307.3" y="325.6" width="141.5" height="12.7" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="378.0" y="333.3" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#475569" text-anchor="middle">cancelar [naoConsolidado] / registrarLog()</text>
+<line x1="739.0" y1="154.0" x2="739.0" y2="241.2" stroke="#1E7E34" stroke-width="1.30"/>
+<polygon points="739.0,248.0 734.5,240.0 743.5,240.0" fill="#1E7E34" stroke="#1E7E34" stroke-width="1.30" stroke-linejoin="round"/>
+<rect x="697.7" y="185.3" width="82.5" height="29.3" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="739.0" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1E7E34" text-anchor="middle">publicar</text>
+<text x="739.0" y="201.3" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1E7E34" text-anchor="middle">[viaPublicaAnonimizada]</text>
+<text x="739.0" y="209.6" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#1E7E34" text-anchor="middle">/ registrarLog()</text>
+<line x1="739.0" y1="300.0" x2="739.0" y2="393.2" stroke="#475569" stroke-width="1.20"/>
+<polygon points="739.0,400.0 734.5,392.0 743.5,392.0" fill="#475569" stroke="#475569" stroke-width="1.20" stroke-linejoin="round"/>
+<rect x="693.7" y="339.5" width="90.7" height="21.0" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="739.0" y="347.2" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#475569" text-anchor="middle">revogar [motivoInformado]</text>
+<text x="739.0" y="355.5" font-family="Arial, Helvetica, sans-serif" font-size="6.7" fill="#475569" text-anchor="middle">/ registrarLog()</text>
+<polyline points="812.0,128.0 850.0,128.0 850.0,424.0" fill="none" stroke="#475569" stroke-width="1.15" stroke-linejoin="round"/>
+<line x1="850.0" y1="424.0" x2="818.8" y2="424.0" stroke="#475569" stroke-width="1.15"/>
+<polygon points="812.0,424.0 820.0,419.5 820.0,428.5" fill="#475569" stroke="#475569" stroke-width="1.15" stroke-linejoin="round"/>
+<rect x="828.8" y="267.7" width="34.4" height="12.6" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="846.0" y="275.3" font-family="Arial, Helvetica, sans-serif" font-size="6.6" fill="#475569" text-anchor="middle" font-weight="bold">revogar</text>
+<rect x="24.0" y="508.0" width="832.0" height="24.0" fill="#F1F5F9" stroke="#CBD5E0" stroke-width="0.80" rx="4.0" ry="4.0"/>
+<rect x="40.0" y="515.0" width="10.0" height="10.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.00" rx="2.0" ry="2.0"/>
+<text x="54.0" y="523.0" font-family="Arial, Helvetica, sans-serif" font-size="7.3" fill="#1A202C" text-anchor="start">Edição / Revisão</text>
+<rect x="184.0" y="515.0" width="10.0" height="10.0" fill="#EDF7ED" stroke="#1E7E34" stroke-width="1.00" rx="2.0" ry="2.0"/>
+<text x="198.0" y="523.0" font-family="Arial, Helvetica, sans-serif" font-size="7.3" fill="#1A202C" text-anchor="start">Ativo / Público no Acervo</text>
+<rect x="376.0" y="515.0" width="10.0" height="10.0" fill="#FDEDEC" stroke="#B84A39" stroke-width="1.00" rx="2.0" ry="2.0"/>
+<text x="390.0" y="523.0" font-family="Arial, Helvetica, sans-serif" font-size="7.3" fill="#1A202C" text-anchor="start">Contingência (Falha de Auditoria)</text>
+<rect x="596.0" y="515.0" width="10.0" height="10.0" fill="#FEF9E7" stroke="#B7791F" stroke-width="1.00" rx="2.0" ry="2.0"/>
+<text x="610.0" y="523.0" font-family="Arial, Helvetica, sans-serif" font-size="7.3" fill="#1A202C" text-anchor="start">Expiração de Prazo (Relógio)</text>
+<rect x="762.0" y="515.0" width="10.0" height="10.0" fill="#F1F5F9" stroke="#475569" stroke-width="1.00" rx="2.0" ry="2.0"/>
+<text x="776.0" y="523.0" font-family="Arial, Helvetica, sans-serif" font-size="7.3" fill="#1A202C" text-anchor="start">Terminal</text>
+</svg>

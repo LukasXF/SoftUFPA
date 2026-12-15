@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840.0" height="490.0" viewBox="0 0 840.0 490.0">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="420.0" y="18.0" font-family="Arial, Helvetica, sans-serif" font-size="11.0" fill="#1B365D" text-anchor="middle" font-weight="bold">SD-03 — Pesquisar Acervo, Exportar PDF/A e Anonimizar Dados Pessoais (LGPD)</text>
+<text x="420.0" y="32.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#B84A39" text-anchor="middle" font-weight="bold">Origem: UC-02, UC-03  |  Requisitos: RF-07, RF-08, RF-09, RF-10  |  RNF-01 (&lt; 2,0 s p95), RNF-04 (ISO 19005)</text>
+<ellipse cx="68.0" cy="46.8" rx="4.8" ry="4.8" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="51.5" x2="68.0" y2="62.4" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="60.5" y1="55.3" x2="75.5" y2="55.3" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="62.4" x2="61.9" y2="71.9" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="62.4" x2="74.1" y2="71.9" stroke="#1B365D" stroke-width="1.50"/>
+<text x="68.0" y="82.9" font-family="Arial, Helvetica, sans-serif" font-size="7.8" fill="#1A202C" text-anchor="middle" font-weight="bold">Auditor /</text>
+<text x="68.0" y="92.4" font-family="Arial, Helvetica, sans-serif" font-size="7.8" fill="#1A202C" text-anchor="middle" font-weight="bold">Pesquisador</text>
+<rect x="185.0" y="50.0" width="94.0" height="30.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30" rx="4.0" ry="4.0"/>
+<text x="232.0" y="68.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1B365D" text-anchor="middle" font-weight="bold">:AcervoDigital</text>
+<rect x="333.0" y="50.0" width="94.0" height="30.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30" rx="4.0" ry="4.0"/>
+<text x="380.0" y="68.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1B365D" text-anchor="middle" font-weight="bold">:Documento</text>
+<ellipse cx="506.0" cy="46.8" rx="4.8" ry="4.8" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="506.0" y1="51.5" x2="506.0" y2="62.4" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="498.5" y1="55.3" x2="513.5" y2="55.3" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="506.0" y1="62.4" x2="499.9" y2="71.9" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="506.0" y1="62.4" x2="512.1" y2="71.9" stroke="#1B365D" stroke-width="1.50"/>
+<text x="506.0" y="82.9" font-family="Arial, Helvetica, sans-serif" font-size="7.8" fill="#1A202C" text-anchor="middle" font-weight="bold">DPO /</text>
+<text x="506.0" y="92.4" font-family="Arial, Helvetica, sans-serif" font-size="7.8" fill="#1A202C" text-anchor="middle" font-weight="bold">Encarregado</text>
+<rect x="591.0" y="50.0" width="94.0" height="30.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30" rx="4.0" ry="4.0"/>
+<text x="638.0" y="68.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1B365D" text-anchor="middle" font-weight="bold">:Dpo</text>
+<rect x="729.0" y="50.0" width="94.0" height="30.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30" rx="4.0" ry="4.0"/>
+<text x="776.0" y="68.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1B365D" text-anchor="middle" font-weight="bold">:ViaPublica</text>
+<line x1="68.0" y1="104.0" x2="68.0" y2="472.0" stroke="#94A3B8" stroke-width="1.00" stroke-dasharray="5,4"/>
+<line x1="232.0" y1="104.0" x2="232.0" y2="472.0" stroke="#94A3B8" stroke-width="1.00" stroke-dasharray="5,4"/>
+<line x1="380.0" y1="104.0" x2="380.0" y2="472.0" stroke="#94A3B8" stroke-width="1.00" stroke-dasharray="5,4"/>
+<line x1="506.0" y1="104.0" x2="506.0" y2="472.0" stroke="#94A3B8" stroke-width="1.00" stroke-dasharray="5,4"/>
+<line x1="638.0" y1="104.0" x2="638.0" y2="472.0" stroke="#94A3B8" stroke-width="1.00" stroke-dasharray="5,4"/>
+<line x1="776.0" y1="104.0" x2="776.0" y2="472.0" stroke="#94A3B8" stroke-width="1.00" stroke-dasharray="5,4"/>
+<rect x="22.0" y="112.0" width="796.0" height="18.0" fill="#F1F5F9" stroke="#CBD5E0" stroke-width="0.80"/>
+<text x="420.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="8.0" fill="#1B365D" text-anchor="middle" font-weight="bold">Parte 1 — Pesquisa Indexada, Filtros Combinados e Exportação Normativa PDF/A (UC-02)</text>
+<rect x="228.0" y="146.0" width="8.0" height="166.0" fill="#DCEAF7" stroke="#1B365D" stroke-width="0.90"/>
+<rect x="376.0" y="236.0" width="8.0" height="28.0" fill="#DCEAF7" stroke="#1B365D" stroke-width="0.90"/>
+<line x1="68.0" y1="148.0" x2="222.1" y2="148.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="228.0,148.0 221.0,151.5 221.0,144.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="148.0" y="143.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1A202C" text-anchor="middle" font-weight="bold">1. pesquisarPorTermo(termo)</text>
+<line x1="68.0" y1="172.0" x2="222.1" y2="172.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="228.0,172.0 221.0,175.5 221.0,168.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="148.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1A202C" text-anchor="middle" font-weight="bold">2. aplicarFiltros(dIni, dFim, tipo, st)</text>
+<rect x="22.0" y="186.0" width="420.0" height="136.0" fill="none" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="22.0,186.0 60.0,186.0 60.0,198.0 53.0,204.0 22.0,204.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.10" stroke-linejoin="round"/>
+<text x="40.0" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="8.0" fill="#1B365D" text-anchor="middle" font-weight="bold">alt</text>
+<text x="66.0" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1E7E34" text-anchor="start" font-weight="bold">[dataInicio &lt;= dataFim e resultados &gt; 0]</text>
+<line x1="228.0" y1="216.0" x2="68.0" y2="216.0" stroke="#334E68" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="75.0,212.5 68.0,216.0 75.0,219.5" fill="none" stroke="#334E68" stroke-width="1.00" stroke-linejoin="round"/>
+<text x="148.0" y="211.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#4A5568" text-anchor="middle" font-style="italic">listaDocumentosPaginada</text>
+<line x1="68.0" y1="238.0" x2="370.1" y2="238.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="376.0,238.0 369.0,241.5 369.0,234.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="222.0" y="233.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1A202C" text-anchor="middle" font-weight="bold">3. exportarPdfA() [status != rascunho]</text>
+<line x1="376.0" y1="260.0" x2="68.0" y2="260.0" stroke="#334E68" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="75.0,256.5 68.0,260.0 75.0,263.5" fill="none" stroke="#334E68" stroke-width="1.00" stroke-linejoin="round"/>
+<text x="222.0" y="255.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#4A5568" text-anchor="middle" font-style="italic">arquivoPdfA (ISO 19005)</text>
+<line x1="22.0" y1="274.0" x2="442.0" y2="274.0" stroke="#B84A39" stroke-width="1.00" stroke-dasharray="5,3"/>
+<text x="30.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#B84A39" text-anchor="start" font-weight="bold">[else: sem resultados ou período inválido — UC-02 3a]</text>
+<line x1="228.0" y1="310.0" x2="68.0" y2="310.0" stroke="#334E68" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="75.0,306.5 68.0,310.0 75.0,313.5" fill="none" stroke="#334E68" stroke-width="1.00" stroke-linejoin="round"/>
+<text x="148.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#4A5568" text-anchor="middle" font-style="italic">aviso("Nenhum documento encontrado")</text>
+<rect x="22.0" y="336.0" width="796.0" height="18.0" fill="#F1F5F9" stroke="#CBD5E0" stroke-width="0.80"/>
+<text x="420.0" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="8.0" fill="#1B365D" text-anchor="middle" font-weight="bold">Parte 2 — Anonimização Irreversível LGPD e Publicação Externa (UC-03)</text>
+<rect x="634.0" y="370.0" width="8.0" height="90.0" fill="#DCEAF7" stroke="#1B365D" stroke-width="0.90"/>
+<rect x="772.0" y="392.0" width="8.0" height="24.0" fill="#DCEAF7" stroke="#1B365D" stroke-width="0.90"/>
+<rect x="376.0" y="432.0" width="8.0" height="24.0" fill="#DCEAF7" stroke="#1B365D" stroke-width="0.90"/>
+<line x1="506.0" y1="372.0" x2="628.0" y2="372.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="634.0,372.0 627.0,375.5 627.0,368.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="570.0" y="367.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1A202C" text-anchor="middle" font-weight="bold">4. anonimizarDocumento(doc, pii)</text>
+<line x1="642.0" y1="394.0" x2="766.0" y2="394.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="772.0,394.0 765.0,397.5 765.0,390.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="707.0" y="389.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1A202C" text-anchor="middle" font-weight="bold">5. aplicarTarjaIrreversivel(txt, pii)</text>
+<line x1="772.0" y1="414.0" x2="642.0" y2="414.0" stroke="#334E68" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="649.0,410.5 642.0,414.0 649.0,417.5" fill="none" stroke="#334E68" stroke-width="1.00" stroke-linejoin="round"/>
+<text x="707.0" y="409.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#4A5568" text-anchor="middle" font-style="italic">viaPublicaGerada(hash)</text>
+<line x1="634.0" y1="434.0" x2="389.9" y2="434.0" stroke="#1B365D" stroke-width="1.20"/>
+<polygon points="384.0,434.0 391.0,430.5 391.0,437.5" fill="#1B365D" stroke="#1B365D" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="509.0" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#1A202C" text-anchor="middle" font-weight="bold">6. publicar() [preserva original restrito]</text>
+<line x1="384.0" y1="454.0" x2="506.0" y2="454.0" stroke="#334E68" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="499.0,457.5 506.0,454.0 499.0,450.5" fill="none" stroke="#334E68" stroke-width="1.00" stroke-linejoin="round"/>
+<text x="445.0" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" fill="#4A5568" text-anchor="middle" font-style="italic">publicacaoConfirmada(Publicado)</text>
+</svg>

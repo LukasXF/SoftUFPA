@@ -1,0 +1,43 @@
+@startuml 01-modelo-contexto
+!theme plain
+skinparam shadowing false
+skinparam roundcorner 10
+skinparam defaultFontName Arial
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #1E3A5F
+}
+
+title Modelo de Contexto — SGDO (Sistema de Gestão e Automação de Documentos Oficiais)
+
+left to right direction
+
+actor "Servidor Redator" as Redator
+actor "Gestor de Setor" as Gestor
+actor "Auditor / Pesquisador" as Auditor
+actor "DPO / Encarregado" as DPO
+
+rectangle "SGDO\n<<sistema>>\n\nCriação padronizada, versionamento,\nauditoria, busca indexada,\nanonimização LGPD e PDF/A\n(inclui banco de dados, logs e índices internos)" as SGDO #EAF2FA
+
+rectangle "AD/LDAP (Autenticação)\n<<sistema vizinho>>\n(Setor de Redes da Instituição)" as AD #FFF4E5
+rectangle "Servidor NTP Institucional\n<<sistema vizinho>>\n(Infraestrutura de TI — Relógio Oficial)" as NTP #FFF4E5
+
+Redator --> SGDO : Credenciais, escolha de template,\nAssunto, Destinatário, texto, salvar/cancelar
+SGDO --> Redator : Minuta formatada, alertas de validação,\nconfirmação de versão salva
+
+Gestor --> SGDO : Revisões, pedido de Diff,\nconsolidar / publicar / revogar
+SGDO --> Gestor : Histórico de versões, Diff,\nlogs auditáveis, status atualizado
+
+Auditor --> SGDO : Termos de busca, filtros combinados,\nrequisição de download PDF/A
+SGDO --> Auditor : Lista paginada, prévia,\narquivo oficial PDF/A (ISO 19005)
+
+DPO --> SGDO : Seleção de trechos PII,\ncomando de anonimização irreversível
+SGDO --> DPO : Via pública tarjada gerada,\nconfirmação do original restrito
+
+SGDO --> AD : Token de requisição de login
+AD --> SGDO : Nome, CPF/Matrícula, Nível de Acesso
+
+SGDO --> NTP : Consulta de sincronização horária
+NTP --> SGDO : Timestamp oficial e disparo de prazo
+
+@enduml

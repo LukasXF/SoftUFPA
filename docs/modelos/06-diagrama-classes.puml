@@ -1,0 +1,118 @@
+@startuml 06-diagrama-classes
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam class {
+  BackgroundColor #FFFFFF
+  HeaderBackgroundColor #EAF2FA
+  BorderColor #1E3A5F
+}
+
+title Diagrama de Classes de Domínio — SGDO (Equipe 02)
+
+class Servidor {
+  +matricula: String
+  +nome: String
+  +nivelAcesso: String
+  +ativo: Boolean
+  --
+  +autenticar(credencial: String): Boolean
+  +instanciarTemplate(template: Template): Documento
+}
+
+class Dpo {
+  +portariaDesignacao: String
+  --
+  +anonimizarDocumento(doc: Documento, trechos: List<String>): ViaPublica
+}
+
+class Template {
+  +codigo: String
+  +tipoDocumental: String
+  +brasao: String
+  +layout: String
+  +ativo: Boolean
+  --
+  +carregarLayout(): String
+  +validarAtivo(): Boolean
+}
+
+class Documento {
+  +numeroSequencial: String
+  +dataCriacao: Date
+  +assunto: String
+  +destinatario: String
+  +ementa: String
+  +status: StatusDocumento
+  +versaoAtual: String
+  +ultimaAlteracao: DateTime
+  --
+  +autopreencherMetadados(servidor: Servidor, dataOficial: DateTime): void
+  +validarCamposObrigatorios(): Boolean
+  +salvarMinuta(conteudo: Text, autor: Servidor, ip: String): Versao
+  +iniciarRevisao(): void
+  +consolidar(): void
+  +publicar(): void
+  +revogar(motivo: String): void
+  +cancelar(motivo: String): void
+  +marcarFalhaAuditoria(): void
+  +retomarRascunho(): void
+  +arquivarPorPrazo(): void
+  +exportarPdfA(): Byte[]
+}
+
+class Versao {
+  +numero: String
+  +conteudo: Text
+  +dataSalvamento: DateTime
+  +congelada: Boolean
+  --
+  +gerarIncremento(tipo: String): Versao
+  +compararDiff(outraVersao: Versao): String
+  +congelar(): void
+}
+
+class LogAuditavel {
+  +idLog: String
+  +idAutor: String
+  +ipOrigem: String
+  +dataHora: DateTime
+  +acaoExecutada: String
+  --
+  +registrarLog(autor: Servidor, doc: Documento, acao: String, timestamp: DateTime): Boolean
+  +consultarHistorico(doc: Documento): List<LogAuditavel>
+}
+
+class AcervoDigital {
+  +nomeAcervo: String
+  +totalDocumentos: Integer
+  +ultimaIndexacao: DateTime
+  --
+  +indexarDocumento(doc: Documento): void
+  +pesquisarPorTermo(termo: String): List<Documento>
+  +aplicarFiltros(dataInicio: Date, dataFim: Date, tipo: String, status: String): List<Documento>
+}
+
+class ViaPublica {
+  +codigoPublicacao: String
+  +conteudoTarjado: Text
+  +dataAnonimizacao: DateTime
+  +hashIntegridade: String
+  --
+  +aplicarTarjaIrreversivel(conteudo: Text, trechos: List<String>): Text
+  +exportarPdfA(): Byte[]
+}
+
+' Generalização
+Servidor <|-- Dpo
+
+' Associações e Agregações (multiplicidade nas duas pontas)
+Servidor "1" -- "0..*" Documento : cria / edita >
+Template "1" -- "0..*" Documento : origina >
+Documento "1" o-- "1..*" Versao : possui >
+Versao "1" -- "1" LogAuditavel : gera >
+AcervoDigital "0..1" o-- "0..*" Documento : indexa >
+Documento "1" -- "0..1" ViaPublica : gera via pública >
+Dpo "1" -- "0..*" ViaPublica : produz >
+
+@enduml

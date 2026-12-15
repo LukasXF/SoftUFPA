@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780.0" height="455.0" viewBox="0 0 780.0 455.0">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="390.0" y="20.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1B365D" text-anchor="middle" font-weight="bold">Diagrama de Casos de Uso — SGDO (Atualizado do P2 · IDs Fixos)</text>
+<rect x="165.0" y="36.0" width="460.0" height="404.0" fill="#FAFBFD" stroke="#1B365D" stroke-width="1.80" rx="6.0" ry="6.0"/>
+<rect x="165.0" y="36.0" width="460.0" height="24.0" fill="#1B365D" stroke="#1B365D" stroke-width="1.00"/>
+<text x="395.0" y="51.5" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SGDO — Sistema de Gestão e Automação de Documentos Oficiais</text>
+<ellipse cx="68.0" cy="77.7" rx="5.7" ry="5.7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="83.5" x2="68.0" y2="96.6" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="59.0" y1="88.0" x2="77.0" y2="88.0" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="96.6" x2="60.6" y2="108.1" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="96.6" x2="75.4" y2="108.1" stroke="#1B365D" stroke-width="1.50"/>
+<text x="68.0" y="119.1" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">Servidor</text>
+<text x="68.0" y="129.3" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">Redator</text>
+<ellipse cx="68.0" cy="179.7" rx="5.7" ry="5.7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="185.5" x2="68.0" y2="198.6" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="59.0" y1="190.0" x2="77.0" y2="190.0" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="198.6" x2="60.6" y2="210.1" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="198.6" x2="75.4" y2="210.1" stroke="#1B365D" stroke-width="1.50"/>
+<text x="68.0" y="221.1" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">Gestor</text>
+<text x="68.0" y="231.3" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">de Setor</text>
+<ellipse cx="68.0" cy="279.7" rx="5.7" ry="5.7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="285.5" x2="68.0" y2="298.6" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="59.0" y1="290.0" x2="77.0" y2="290.0" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="298.6" x2="60.6" y2="310.1" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="298.6" x2="75.4" y2="310.1" stroke="#1B365D" stroke-width="1.50"/>
+<text x="68.0" y="321.1" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">Auditor /</text>
+<text x="68.0" y="331.3" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">Pesquisador</text>
+<ellipse cx="68.0" cy="371.7" rx="5.7" ry="5.7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="377.5" x2="68.0" y2="390.6" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="59.0" y1="382.0" x2="77.0" y2="382.0" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="390.6" x2="60.6" y2="402.1" stroke="#1B365D" stroke-width="1.50"/>
+<line x1="68.0" y1="390.6" x2="75.4" y2="402.1" stroke="#1B365D" stroke-width="1.50"/>
+<text x="68.0" y="413.1" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">DPO /</text>
+<text x="68.0" y="423.3" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1A202C" text-anchor="middle" font-weight="bold">Encarregado</text>
+<rect x="655.0" y="204.0" width="112.0" height="68.0" fill="#FFF4E5" stroke="#C05621" stroke-width="1.50" rx="6.0" ry="6.0"/>
+<text x="711.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#C05621" text-anchor="middle" font-style="italic">&lt;&lt;sistema vizinho&gt;&gt;</text>
+<text x="711.0" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="9.6" fill="#1A202C" text-anchor="middle" font-weight="bold">AD/LDAP</text>
+<text x="711.0" y="255.0" font-family="Arial, Helvetica, sans-serif" font-size="8.0" fill="#4A5568" text-anchor="middle">(Autenticação)</text>
+<ellipse cx="308.0" cy="102.0" rx="118.0" ry="28.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30"/>
+<text x="308.0" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#1B365D" text-anchor="middle" font-weight="bold">UC-00 · Instanciar e preencher template</text>
+<text x="308.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">(RF-00, RF-01, RF-03, RF-04, RF-05)</text>
+<ellipse cx="308.0" cy="174.0" rx="118.0" ry="28.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30"/>
+<text x="308.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#1B365D" text-anchor="middle" font-weight="bold">UC-01 · Revisar e versionar minuta</text>
+<text x="308.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">(RF-03, RF-04, RF-05, RF-06)</text>
+<ellipse cx="308.0" cy="246.0" rx="118.0" ry="28.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30"/>
+<text x="308.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#1B365D" text-anchor="middle" font-weight="bold">UC-02 · Pesquisar acervo e exportar PDF/A</text>
+<text x="308.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">(RF-07, RF-08, RF-10)</text>
+<ellipse cx="308.0" cy="318.0" rx="118.0" ry="28.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30"/>
+<text x="308.0" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#1B365D" text-anchor="middle" font-weight="bold">UC-03 · Anonimizar dados pessoais</text>
+<text x="308.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">(RF-09, RF-05 (LGPD))</text>
+<ellipse cx="308.0" cy="390.0" rx="118.0" ry="28.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30"/>
+<text x="308.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="8.1" fill="#1B365D" text-anchor="middle" font-weight="bold">UC-04 · Consolidar, publicar ou revogar</text>
+<text x="308.0" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">(Ciclo de vida · RF-04, RF-05)</text>
+<ellipse cx="542.0" cy="238.0" rx="70.0" ry="30.0" fill="#E8F8F5" stroke="#1E7E34" stroke-width="1.40"/>
+<text x="542.0" y="231.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1E7E34" text-anchor="middle" font-weight="bold">UC-05</text>
+<text x="542.0" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="7.8" fill="#1A202C" text-anchor="middle" font-weight="bold">Autenticar servidor</text>
+<text x="542.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" fill="#4A5568" text-anchor="middle">(Seção 4.4)</text>
+<line x1="95.0" y1="95.0" x2="190.0" y2="102.0" stroke="#1B365D" stroke-width="1.20"/>
+<line x1="95.0" y1="106.0" x2="190.0" y2="166.0" stroke="#1B365D" stroke-width="1.10" stroke-dasharray="3,2"/>
+<line x1="95.0" y1="195.0" x2="190.0" y2="178.0" stroke="#1B365D" stroke-width="1.20"/>
+<line x1="95.0" y1="206.0" x2="190.0" y2="382.0" stroke="#1B365D" stroke-width="1.20"/>
+<line x1="95.0" y1="294.0" x2="190.0" y2="248.0" stroke="#1B365D" stroke-width="1.20"/>
+<line x1="95.0" y1="386.0" x2="190.0" y2="322.0" stroke="#1B365D" stroke-width="1.20"/>
+<line x1="426.0" y1="102.0" x2="476.0" y2="222.0" stroke="#1E7E34" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="469.8,217.0 476.0,222.0 476.8,214.1" fill="none" stroke="#1E7E34" stroke-width="1.00" stroke-linejoin="round"/>
+<line x1="426.0" y1="174.0" x2="474.0" y2="230.0" stroke="#1E7E34" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="466.6,227.2 474.0,230.0 472.3,222.2" fill="none" stroke="#1E7E34" stroke-width="1.00" stroke-linejoin="round"/>
+<line x1="426.0" y1="246.0" x2="472.0" y2="238.0" stroke="#1E7E34" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="465.8,242.9 472.0,238.0 464.5,235.5" fill="none" stroke="#1E7E34" stroke-width="1.00" stroke-linejoin="round"/>
+<line x1="426.0" y1="318.0" x2="474.0" y2="246.0" stroke="#1E7E34" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="473.3,253.9 474.0,246.0 467.0,249.7" fill="none" stroke="#1E7E34" stroke-width="1.00" stroke-linejoin="round"/>
+<line x1="426.0" y1="390.0" x2="476.0" y2="254.0" stroke="#1E7E34" stroke-width="1.00" stroke-dasharray="4,3"/>
+<polyline points="477.2,261.9 476.0,254.0 470.0,259.3" fill="none" stroke="#1E7E34" stroke-width="1.00" stroke-linejoin="round"/>
+<rect x="426.3" y="139.3" width="47.3" height="13.3" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="450.0" y="147.4" font-family="Arial, Helvetica, sans-serif" font-size="7.2" fill="#1E7E34" text-anchor="middle" font-style="italic">&lt;&lt;include&gt;&gt;</text>
+<rect x="426.3" y="319.3" width="47.3" height="13.3" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="450.0" y="327.4" font-family="Arial, Helvetica, sans-serif" font-size="7.2" fill="#1E7E34" text-anchor="middle" font-style="italic">&lt;&lt;include&gt;&gt;</text>
+<line x1="612.0" y1="238.0" x2="655.0" y2="238.0" stroke="#C05621" stroke-width="1.30"/>
+</svg>

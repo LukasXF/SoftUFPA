@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="850.0" height="415.0" viewBox="0 0 850.0 415.0">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="425.0" y="19.0" font-family="Arial, Helvetica, sans-serif" font-size="11.0" fill="#1B365D" text-anchor="middle" font-weight="bold">Visão Física (Diagrama de Implantação) — O Que Roda em Qual Máquina</text>
+<polygon points="18.0,96.0 28.0,86.0 170.0,86.0 160.0,96.0" fill="#FFFFFF" stroke="#1E7E34" stroke-width="1.30" stroke-linejoin="round"/>
+<polygon points="160.0,96.0 170.0,86.0 170.0,308.0 160.0,318.0" fill="#D6E4F0" stroke="#1E7E34" stroke-width="1.30" stroke-linejoin="round"/>
+<rect x="18.0" y="96.0" width="142.0" height="222.0" fill="#EDF7ED" stroke="#1E7E34" stroke-width="1.30"/>
+<text x="26.0" y="109.8" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Estação do Usuário</text>
+<text x="26.0" y="121.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">(Win / Linux / macOS)</text>
+<rect x="28.0" y="152.0" width="122.0" height="118.0" fill="#FFFFFF" stroke="#1E7E34" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="89.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="7.2" fill="#1E7E34" text-anchor="middle" font-style="italic">&lt;&lt;artefato&gt;&gt;</text>
+<text x="89.0" y="188.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" fill="#1A202C" text-anchor="middle" font-weight="bold">Navegador Web</text>
+<text x="89.0" y="210.9" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#4A5568" text-anchor="middle">Chrome, Edge,</text>
+<text x="89.0" y="220.2" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#4A5568" text-anchor="middle">Firefox ou Safari</text>
+<text x="89.0" y="229.4" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#4A5568" text-anchor="middle">(SPA SGDO</text>
+<text x="89.0" y="238.7" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#4A5568" text-anchor="middle">sem plugins)</text>
+<text x="89.0" y="247.9" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#4A5568" text-anchor="middle">[RNF-05]</text>
+<polygon points="214.0,54.0 224.0,44.0 426.0,44.0 416.0,54.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.30" stroke-linejoin="round"/>
+<polygon points="416.0,54.0 426.0,44.0 426.0,354.0 416.0,364.0" fill="#D6E4F0" stroke="#1B365D" stroke-width="1.30" stroke-linejoin="round"/>
+<rect x="214.0" y="54.0" width="202.0" height="310.0" fill="#EAF2FA" stroke="#1B365D" stroke-width="1.30"/>
+<text x="222.0" y="67.8" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Servidor de Aplicação</text>
+<text x="222.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Institucional (VM Linux)</text>
+<rect x="226.0" y="100.0" width="178.0" height="50.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="315.0" y="118.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#1B365D" text-anchor="middle" font-weight="bold">Nginx Reverse Proxy</text>
+<text x="315.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">TLS/HTTPS + Healthcheck + Balanceador</text>
+<rect x="226.0" y="162.0" width="178.0" height="52.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="315.0" y="180.0" font-family="Arial, Helvetica, sans-serif" font-size="8.3" fill="#1B365D" text-anchor="middle" font-weight="bold">SGDO — Instância 1 (Ativa)</text>
+<text x="315.0" y="196.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Monólito Modular (6 componentes)</text>
+<rect x="226.0" y="224.0" width="178.0" height="52.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="315.0" y="242.0" font-family="Arial, Helvetica, sans-serif" font-size="8.3" fill="#1B365D" text-anchor="middle" font-weight="bold">SGDO — Instância 2 (Failover)</text>
+<text x="315.0" y="258.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Alta Disponibilidade [RNF-03: 99,5%]</text>
+<rect x="226.0" y="288.0" width="178.0" height="58.0" fill="#FFF8EB" stroke="#B84A39" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="315.0" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="8.3" fill="#B84A39" text-anchor="middle" font-weight="bold">Worker PDF/A (ISO 19005)</text>
+<text x="315.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">Cota isolada CPU (cgroups) [RNF-04]</text>
+<text x="315.0" y="332.7" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A5568" text-anchor="middle">Fila limitada (mitigação ADR 0001)</text>
+<polygon points="474.0,54.0 484.0,44.0 668.0,44.0 658.0,54.0" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.30" stroke-linejoin="round"/>
+<polygon points="658.0,54.0 668.0,44.0 668.0,354.0 658.0,364.0" fill="#D6E4F0" stroke="#5B2C6F" stroke-width="1.30" stroke-linejoin="round"/>
+<rect x="474.0" y="54.0" width="184.0" height="310.0" fill="#F4ECF7" stroke="#5B2C6F" stroke-width="1.30"/>
+<text x="482.0" y="67.8" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Servidor de Dados</text>
+<text x="482.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Institucional (VM Linux)</text>
+<rect x="486.0" y="102.0" width="160.0" height="74.0" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="566.0" y="120.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#5B2C6F" text-anchor="middle" font-weight="bold">PostgreSQL Primário</text>
+<text x="566.0" y="140.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Dados ACID + GIN FTS</text>
+<text x="566.0" y="149.4" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">LogAuditavel append-only</text>
+<text x="566.0" y="158.3" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">[RNF-01: &lt; 2,0 s p95]</text>
+<rect x="486.0" y="190.0" width="160.0" height="68.0" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="566.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#5B2C6F" text-anchor="middle" font-weight="bold">PostgreSQL Standby</text>
+<text x="566.0" y="226.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Streaming Replication +</text>
+<text x="566.0" y="235.4" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Backup Diário Automatizado</text>
+<text x="566.0" y="244.3" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">[RNF-03: 99,5% Uptime]</text>
+<rect x="486.0" y="274.0" width="160.0" height="72.0" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="566.0" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" fill="#5B2C6F" text-anchor="middle" font-weight="bold">Volume Replicado</text>
+<text x="566.0" y="312.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Cache Imutável PDF/A</text>
+<text x="566.0" y="321.4" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">+ Brasões e Templates</text>
+<text x="566.0" y="330.3" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">(sem reconversão CPU)</text>
+<polygon points="704.0,96.0 714.0,86.0 838.0,86.0 828.0,96.0" fill="#FFFFFF" stroke="#C05621" stroke-width="1.30" stroke-linejoin="round"/>
+<polygon points="828.0,96.0 838.0,86.0 838.0,308.0 828.0,318.0" fill="#D6E4F0" stroke="#C05621" stroke-width="1.30" stroke-linejoin="round"/>
+<rect x="704.0" y="96.0" width="124.0" height="222.0" fill="#FFF4E5" stroke="#C05621" stroke-width="1.30"/>
+<text x="712.0" y="109.8" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Infraestrutura</text>
+<text x="712.0" y="121.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" fill="#1B365D" text-anchor="start" font-weight="bold">Externa</text>
+<rect x="714.0" y="146.0" width="104.0" height="68.0" fill="#FFFFFF" stroke="#C05621" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="766.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#C05621" text-anchor="middle" font-weight="bold">AD/LDAP</text>
+<text x="766.0" y="188.9" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Setor de Redes</text>
+<text x="766.0" y="197.8" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Autenticação</text>
+<rect x="714.0" y="230.0" width="104.0" height="68.0" fill="#FFFFFF" stroke="#C05621" stroke-width="1.10" rx="4.0" ry="4.0"/>
+<text x="766.0" y="250.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#C05621" text-anchor="middle" font-weight="bold">Servidor NTP</text>
+<text x="766.0" y="272.9" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Relógio Oficial</text>
+<text x="766.0" y="281.8" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#4A5568" text-anchor="middle">Timestamp</text>
+<line x1="160.0" y1="196.0" x2="209.6" y2="137.2" stroke="#1E7E34" stroke-width="1.35"/>
+<polygon points="214.0,132.0 212.3,141.0 205.4,135.2" fill="#1E7E34" stroke="#1E7E34" stroke-width="1.35" stroke-linejoin="round"/>
+<rect x="170.7" y="141.1" width="32.6" height="21.8" fill="#FFFFFF" stroke="#1E7E34" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="187.0" y="149.1" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#1E7E34" text-anchor="middle" font-weight="bold">HTTPS</text>
+<text x="187.0" y="157.7" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#1E7E34" text-anchor="middle" font-weight="bold">(443)</text>
+<line x1="416.0" y1="188.0" x2="468.7" y2="146.2" stroke="#5B2C6F" stroke-width="1.35"/>
+<polygon points="474.0,142.0 470.5,150.5 464.9,143.4" fill="#5B2C6F" stroke="#5B2C6F" stroke-width="1.35" stroke-linejoin="round"/>
+<rect x="426.4" y="139.2" width="39.2" height="21.5" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="446.0" y="147.1" font-family="Arial, Helvetica, sans-serif" font-size="6.9" fill="#5B2C6F" text-anchor="middle" font-weight="bold">TCP/TLS</text>
+<text x="446.0" y="155.7" font-family="Arial, Helvetica, sans-serif" font-size="6.9" fill="#5B2C6F" text-anchor="middle" font-weight="bold">5432</text>
+<line x1="416.0" y1="314.0" x2="467.2" y2="314.0" stroke="#B84A39" stroke-width="1.25"/>
+<polygon points="474.0,314.0 466.0,318.5 466.0,309.5" fill="#B84A39" stroke="#B84A39" stroke-width="1.25" stroke-linejoin="round"/>
+<rect x="430.4" y="289.2" width="29.3" height="21.5" fill="#FFFFFF" stroke="#B84A39" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="445.0" y="297.1" font-family="Arial, Helvetica, sans-serif" font-size="6.9" fill="#B84A39" text-anchor="middle">PDF/A</text>
+<text x="445.0" y="305.7" font-family="Arial, Helvetica, sans-serif" font-size="6.9" fill="#B84A39" text-anchor="middle">cache</text>
+<line x1="566.0" y1="176.0" x2="566.0" y2="183.2" stroke="#5B2C6F" stroke-width="1.20"/>
+<polygon points="566.0,190.0 561.5,182.0 570.5,182.0" fill="#5B2C6F" stroke="#5B2C6F" stroke-width="1.20" stroke-linejoin="round"/>
+<text x="608.0" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" fill="#5B2C6F" text-anchor="start" font-style="italic">Replicação</text>
+<polyline points="370.0,44.0 370.0,32.0 766.0,32.0" fill="none" stroke="#C05621" stroke-width="1.25" stroke-linejoin="round"/>
+<line x1="766.0" y1="32.0" x2="766.0" y2="79.2" stroke="#C05621" stroke-width="1.25"/>
+<polygon points="766.0,86.0 761.5,78.0 770.5,78.0" fill="#C05621" stroke="#C05621" stroke-width="1.25" stroke-linejoin="round"/>
+<rect x="488.2" y="25.4" width="223.5" height="13.2" fill="#FFFFFF" stroke="#C05621" stroke-width="0.60" rx="3.0" ry="3.0"/>
+<text x="600.0" y="33.4" font-family="Arial, Helvetica, sans-serif" font-size="7.1" fill="#C05621" text-anchor="middle" font-weight="bold">LDAPS (636) -&gt; AD/LDAP  |  NTP (UDP 123) -&gt; Relógio Oficial</text>
+<rect x="18.0" y="378.0" width="814.0" height="24.0" fill="#F1F5F9" stroke="#CBD5E0" stroke-width="0.80" rx="4.0" ry="4.0"/>
+<text x="425.0" y="393.0" font-family="Arial, Helvetica, sans-serif" font-size="7.4" fill="#334E68" text-anchor="middle">Separação física entre Nó de Aplicação (2 instâncias + worker isolado) e Nó de Dados (Primário + Standby) suporta RNF-03 (99,5% Uptime) e RNF-01 (&lt; 2,0 s p95).</text>
+</svg>

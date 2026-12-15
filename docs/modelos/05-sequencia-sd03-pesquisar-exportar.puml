@@ -1,0 +1,51 @@
+@startuml 05-sequencia-sd03-pesquisar-exportar
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam sequence {
+  ArrowColor #1E3A5F
+  ActorBorderColor #1E3A5F
+  LifeLineBorderColor #4A6572
+  ParticipantBackgroundColor #EAF2FA
+  ParticipantBorderColor #1E3A5F
+}
+
+title SD-03 — Pesquisar Acervo, Exportar PDF/A e Anonimizar Dados Pessoais\n(UC-02, UC-03 · RF-07, RF-08, RF-09, RF-10 · RNF-01, RNF-04)
+
+actor "Auditor /\nPesquisador" as Auditor
+participant ":AcervoDigital" as Acervo
+participant ":Documento" as Doc
+actor "DPO /\nEncarregado" as DPOActor
+participant ":Dpo" as DpoCls
+participant ":ViaPublica" as Via
+
+== Pesquisa Indexada e Exportação Normativa (UC-02) ==
+Auditor -> Acervo : pesquisarPorTermo(termo)
+activate Acervo
+Auditor -> Acervo : aplicarFiltros(dataInicio, dataFim, tipo, status)
+
+alt dataInicio <= dataFim e resultados encontrados
+  Acervo --> Auditor : listaDocumentosPaginada
+  deactivate Acervo
+  Auditor -> Doc : exportarPdfA()
+  activate Doc
+  Doc --> Auditor : arquivoPdfA(ISO 19005)
+  deactivate Doc
+else nenhum resultado ou período inválido (Exceção UC-02 3a)
+  Acervo --> Auditor : aviso("Nenhum documento encontrado / verifique filtros")
+end
+
+== Anonimização Irreversível LGPD e Publicação (UC-03) ==
+DPOActor -> DpoCls : anonimizarDocumento(doc, trechosPii)
+activate DpoCls
+DpoCls -> Via : aplicarTarjaIrreversivel(conteudo, trechosPii)
+activate Via
+Via --> DpoCls : viaPublicaGerada(hashIntegridade)
+deactivate Via
+DpoCls -> Doc : publicar()
+activate Doc
+Doc --> DPOActor : publicacaoConfirmada(status = Publicado)
+deactivate Doc
+deactivate DpoCls
+
+@enduml

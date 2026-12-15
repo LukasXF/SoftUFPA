@@ -1,0 +1,44 @@
+@startuml 02-casos-de-uso
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam usecase {
+  BackgroundColor #EAF2FA
+  BorderColor #1E3A5F
+}
+
+title Diagrama de Casos de Uso — SGDO (Atualizado do P2 · Equipe 02)
+
+left to right direction
+
+actor "Servidor Redator" as Redator
+actor "Gestor de Setor" as Gestor
+actor "Auditor / Pesquisador" as Auditor
+actor "DPO / Encarregado" as DPO
+actor "AD/LDAP (Autenticação)" as AD <<sistema vizinho>>
+
+rectangle "SGDO — Sistema de Gestão e Automação de Documentos Oficiais" {
+  usecase "UC-00\nInstanciar e preencher template\n(RF-00, RF-01, RF-03, RF-04, RF-05)" as UC00
+  usecase "UC-01\nRevisar e versionar minuta\n(RF-03, RF-04, RF-05, RF-06)" as UC01
+  usecase "UC-02\nPesquisar acervo e exportar PDF/A\n(RF-07, RF-08, RF-10)" as UC02
+  usecase "UC-03\nAnonimizar dados pessoais\npara publicação (RF-09, RF-05)" as UC03
+  usecase "UC-04\nConsolidar, publicar ou\nrevogar documento (RF-04, RF-05)" as UC04
+  usecase "UC-05\nAutenticar servidor\n(Integração Seção 4.4)" as UC05
+}
+
+Redator --> UC00
+Redator --> UC01
+Gestor --> UC01
+Gestor --> UC04
+Auditor --> UC02
+DPO --> UC03
+
+UC00 ..> UC05 : <<include>>
+UC01 ..> UC05 : <<include>>
+UC02 ..> UC05 : <<include>>
+UC03 ..> UC05 : <<include>>
+UC04 ..> UC05 : <<include>>
+
+UC05 --> AD
+
+@enduml

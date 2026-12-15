@@ -1,0 +1,47 @@
+@startuml 09-arquitetura-visao-fisica
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+
+title Visão Física (Implantação) — SGDO (Equipe 02)
+
+node "Estação do Usuário\n(Windows / Linux / macOS)" as ClientNode #EDF7ED {
+  artifact "Navegador Web\n(Chrome, Edge, Firefox, Safari)\nSPA SGDO sem plugins [RNF-05]" as Browser
+}
+
+node "Servidor de Aplicação Institucional\n(VM Linux · Alta Disponibilidade [RNF-03])" as AppNode #EAF2FA {
+  component "Nginx Reverse Proxy\n(TLS/HTTPS + Balanceamento)" as Nginx
+  component "SGDO Instância 1\n(Monólito Modular)" as App1
+  component "SGDO Instância 2\n(Failover / Rolling Update)" as App2
+  component "Worker PDF/A (ISO 19005)\n(Cota isolada de CPU [RNF-04])" as Worker
+}
+
+node "Servidor de Dados Institucional\n(VM Linux · Redundância [RNF-03])" as DbNode #F4ECF7 {
+  database "PostgreSQL Primário\n(Dados + GIN FTS + Log Append-Only)\n[RNF-01]" as PgMain
+  database "PostgreSQL Standby\n(Replicação + Backup Diário)\n[RNF-03]" as PgStandby
+  folder "Volume Replicado\n(Cache PDF/A Imutável + Brasões)" as Storage
+}
+
+node "Infraestrutura Externa\n(Sistemas Vizinhos)" as ExtNode #FFF4E5 {
+  component "Servidor AD/LDAP\n(Setor de Redes)" as AD
+  component "Servidor NTP\n(Relógio Oficial)" as NTP
+}
+
+Browser --> Nginx : HTTPS (443)
+Nginx --> App1 : HTTP interno
+Nginx --> App2 : HTTP interno
+App1 --> Worker : Fila local limitada
+App2 --> Worker : Fila local limitada
+
+App1 --> PgMain : TCP/TLS (5432)
+App2 --> PgMain : TCP/TLS (5432)
+PgMain --> PgStandby : Streaming Replication
+Worker --> Storage : Grava/lê PDF/A cache
+Nginx --> Storage : Serve PDF/A estático
+
+App1 --> AD : LDAPS (636)
+App2 --> AD : LDAPS (636)
+App1 --> NTP : UDP (123)
+App2 --> NTP : UDP (123)
+
+@enduml

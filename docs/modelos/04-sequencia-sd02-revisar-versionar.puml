@@ -1,0 +1,63 @@
+@startuml 04-sequencia-sd02-revisar-versionar
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam sequence {
+  ArrowColor #1E3A5F
+  ActorBorderColor #1E3A5F
+  LifeLineBorderColor #4A6572
+  ParticipantBackgroundColor #EAF2FA
+  ParticipantBorderColor #1E3A5F
+}
+
+title SD-02 — Revisar Minuta, Comparar (Diff), Auditar e Consolidar no Acervo\n(UC-01, UC-04 · RF-03, RF-04, RF-05, RF-06)
+
+actor "Gestor de Setor" as Gestor
+participant ":Documento" as Doc
+participant ":Versao" as Ver
+participant ":LogAuditavel" as Log
+participant "Servidor NTP\nInstitucional" as NTP <<sistema vizinho>>
+participant ":AcervoDigital" as Acervo
+
+Gestor -> Doc : iniciarRevisao()
+activate Doc
+Doc --> Gestor : minutaEmRevisao(status = Em revisão)
+
+Gestor -> Ver : compararDiff(versaoAnterior)
+activate Ver
+Ver --> Gestor : diferencasTexto
+deactivate Ver
+
+Gestor -> Doc : salvarMinuta(conteudoRevisado, autor, ip)
+Doc -> Doc : validarCamposObrigatorios()
+Doc -> Ver : gerarIncremento("revisao")
+activate Ver
+Ver -> Log : registrarLog(autor, doc, "revisao", timestamp)
+activate Log
+Log -> NTP : obterTimestampOficial()
+activate NTP
+NTP --> Log : timestampOficial
+deactivate NTP
+
+alt log auditável gravado com sucesso (transação atômica)
+  Ver -> Ver : congelar()
+  Log --> Ver : confirmacaoAuditoria
+  Ver --> Doc : novaVersaoConfirmada(v1.1)
+  Doc --> Gestor : versaoSalva(v1.1)
+  Gestor -> Doc : consolidar()
+  Doc -> Acervo : indexarDocumento(doc)
+  activate Acervo
+  Acervo --> Gestor : documentoConsolidado(status = Consolidado)
+  deactivate Acervo
+else falha na gravação do log (Exceção UC-01 4a)
+  Log --> Doc : erroPersistenciaAuditoria
+  deactivate Log
+  deactivate Ver
+  Doc -> Doc : marcarFalhaAuditoria()
+  Doc --> Gestor : alertaBloqueio("v1.1 revertida: falha de auditoria")
+  Gestor -> Doc : retomarRascunho()
+  Doc --> Gestor : minutaRestaurada(status = Em rascunho)
+end
+deactivate Doc
+
+@enduml

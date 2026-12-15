@@ -1,0 +1,69 @@
+@startuml 03-sequencia-sd01-criar-versionar
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam sequence {
+  ArrowColor #1E3A5F
+  ActorBorderColor #1E3A5F
+  LifeLineBorderColor #4A6572
+  ParticipantBackgroundColor #EAF2FA
+  ParticipantBorderColor #1E3A5F
+}
+
+title SD-01 — Fluxo Único: Instanciar Template, Autopreencher Metadados e Salvar Minuta\n(UC-00, UC-05 · RF-00, RF-01, RF-03, RF-04, RF-05)
+
+actor "Servidor Redator" as Redator
+participant ":Servidor" as Serv
+participant "AD/LDAP\n(Autenticação)" as AD <<sistema vizinho>>
+participant ":Template" as Tpl
+participant ":Documento" as Doc
+participant ":Versao" as Ver
+participant ":LogAuditavel" as Log
+
+Redator -> Serv : autenticar(credencial)
+activate Serv
+Serv -> AD : validarCredenciais(token)
+activate AD
+AD --> Serv : perfil(nome, matricula, nivelAcesso)
+deactivate AD
+deactivate Serv
+
+Redator -> Serv : instanciarTemplate(template)
+activate Serv
+Serv -> Tpl : carregarLayout()
+activate Tpl
+Tpl --> Serv : layoutComTags
+deactivate Tpl
+Serv -> Doc : autopreencherMetadados(servidor, dataOficial)
+activate Doc
+Doc --> Redator : minutaAberta(v1.0, Em rascunho)
+deactivate Doc
+deactivate Serv
+
+Redator -> Doc : salvarMinuta(conteudo, autor, ip)
+activate Doc
+Doc -> Doc : validarCamposObrigatorios()
+
+alt campos Assunto e Destinatário preenchidos (T-01)
+  Doc -> Ver : gerarIncremento("rascunho")
+  activate Ver
+  Ver -> Log : registrarLog(autor, doc, "salvamento", timestamp)
+  activate Log
+  Log --> Ver : logConfirmado
+  deactivate Log
+  Ver --> Doc : versaoSalva(v1.0)
+  deactivate Ver
+  Doc --> Redator : confirmacao("Minuta salva e versionada")
+else Assunto ou Destinatário vazio (Exceção UC-00 4a / T-01)
+  Doc --> Redator : alertaValidacao("Campo obrigatório ausente")
+else Redator solicita descarte da minuta (Cancelamento)
+  Redator -> Doc : cancelar("descartada pelo redator")
+  Doc -> Log : registrarLog(autor, doc, "cancelamento", timestamp)
+  activate Log
+  Log --> Doc : logConfirmado
+  deactivate Log
+  Doc --> Redator : minutaCancelada(status = Cancelado)
+end
+deactivate Doc
+
+@enduml

@@ -1,0 +1,64 @@
+@startuml 08-arquitetura-blocos
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangle {
+  RoundCorner 8
+}
+
+title Arquitetura em Blocos — SGDO (Monólito Modular em Camadas + Repositório)
+
+top to bottom direction
+
+rectangle "Camada de Apresentação (Cliente Web — Padrão Cliente-Servidor)" #EDF7ED {
+  component "Cliente Web SPA\n(Chrome, Edge, Firefox, Safari sem plugins)\n[RNF-02, RNF-05]" as SPA
+}
+
+rectangle "Camada de Aplicação e Domínio — SGDO (Monólito Modular)" #EAF2FA {
+  component "Autenticação e Controle de Acesso\n[UC-05, Seção 4.4, RF-00, RF-09]" as Auth
+  component "Gestão de Templates e Edição\n[UC-00, RF-00, RF-01, RF-03]" as Edicao
+  component "Controle de Versionamento e Auditoria\n[UC-01, UC-04, RF-04, RF-05, RF-06]" as VersaoAud
+  component "Indexação e Busca no Acervo\n[UC-02, RF-07, RF-08, RNF-01]" as Busca
+  component "Anonimização e Conformidade LGPD\n[UC-03, RF-09]" as LGPD
+  component "Exportação Normativa PDF/A\n[UC-02, RF-10, RNF-04]" as PdfA
+}
+
+rectangle "Camada de Dados — Padrão Repositório (Dentro da Fronteira SGDO)" #F4ECF7 {
+  database "Persistência Relacional e Índice Full-Text\n(PostgreSQL + GIN FTS + Auditoria Append-Only + Volume PDF/A)\n[RF-04, RF-05, RF-07, RNF-01, RNF-03]" as Repo
+}
+
+rectangle "Sistemas Vizinhos (Fora da Fronteira SGDO)" #FFF4E5 {
+  component "AD/LDAP (Autenticação)\n[Setor de Redes]" as AD
+  component "Servidor NTP Institucional\n[Relógio Oficial]" as NTP
+}
+
+SPA --> Auth : HTTPS / REST (JWT)
+SPA --> Edicao : HTTPS / REST
+SPA --> VersaoAud : HTTPS / REST
+SPA --> Busca : HTTPS / REST
+SPA --> LGPD : HTTPS / REST
+SPA --> PdfA : HTTPS / REST
+
+Auth --> AD : LDAPS (636)\nValida credenciais e perfil
+VersaoAud --> NTP : NTP (UDP 123)\nTimestamp oficial e prazo
+
+Edicao --> VersaoAud : Dispara versão + log atômico
+LGPD --> VersaoAud : Registra auditoria de publicação
+VersaoAud --> Busca : Indexa documento consolidado
+PdfA --> Repo : Lê consolidado / cache PDF/A
+
+Edicao --> Repo : SQL / ACID
+VersaoAud --> Repo : Transação ACID (Versao + Log)
+Busca --> Repo : Consulta Full-Text (GIN)
+LGPD --> Repo : Persiste ViaPublica + protege original
+Auth --> Repo : Sessões e perfis
+
+legend right
+  |= Cor |= Camada / Fronteira |
+  | <#EDF7ED> | Apresentação (Navegador Web) |
+  | <#EAF2FA> | Aplicação / Domínio (Monólito Modular) |
+  | <#F4ECF7> | Dados / Repositório (Interno ao SGDO) |
+  | <#FFF4E5> | Sistemas Vizinhos (Fora da fronteira) |
+endlegend
+
+@enduml

@@ -1,0 +1,48 @@
+@startuml 07-maquina-estados-documento
+!theme plain
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam state {
+  BackgroundColor #EAF2FA
+  BorderColor #1E3A5F
+  ArrowColor #1E3A5F
+}
+
+title Máquina de Estados da Entidade Central: Documento (atributo status)
+
+state "Em rascunho" as Rascunho
+state "Em revisão" as Revisao
+state "Falha de auditoria" as Falha #FDEDEC
+state "Consolidado" as Consolidado #E8F8F5
+state "Publicado" as Publicado #E8F8F5
+state "Revogado" as Revogado #F4F6F7
+state "Cancelado" as Cancelado #F4F6F7
+state "Arquivado por prazo" as Arquivado #FEF9E7
+
+[*] --> Rascunho : instanciarTemplate [template.ativo == true] /\nautopreencherMetadados(), gerarVersao(v1.0)
+
+Rascunho --> Rascunho : salvarMinuta [assunto != vazio && destinatario != vazio] /\ngerarIncremento(), registrarLog()
+Rascunho --> Revisao : iniciarRevisao [versoes >= 1] / bloquearEdicaoSimultanea()
+Rascunho --> Falha : falharLog [erroPersistenciaAuditoria] /\nreverterVersao(), marcarFalhaAuditoria()
+Rascunho --> Cancelado : cancelar [naoConsolidado] / registrarLog(cancelamento)
+Rascunho --> Arquivado : prazoInatividadeVence [diasSemAlteracao > 30] /\narquivarPorPrazo(), registrarLog()
+
+Revisao --> Revisao : salvarMinuta [assunto != vazio && destinatario != vazio] /\ngerarIncremento(), registrarLog()
+Revisao --> Rascunho : retomarRascunho [ajustesNecessarios] / liberarParaRedator()
+Revisao --> Falha : falharLog [erroPersistenciaAuditoria] /\nreverterVersao(), marcarFalhaAuditoria()
+Revisao --> Consolidado : consolidar [camposValidos && logGravado] /\ncongelar(), indexarDocumento()
+Revisao --> Cancelado : cancelar [naoConsolidado] / registrarLog(cancelamento)
+Revisao --> Arquivado : prazoInatividadeVence [diasSemAlteracao > 30] /\narquivarPorPrazo(), registrarLog()
+
+Falha --> Rascunho : retomarRascunho [auditoriaRestabelecida] / restaurarUltimaVersao()
+Falha --> Cancelado : cancelar [desistenciaAposFalha] / descartarAlteracoes()
+
+Consolidado --> Publicado : publicar [viaPublicaAnonimizada] /\ndisponibilizarViaPublica(), registrarLog()
+Consolidado --> Revogado : revogar [motivoInformado] / atualizarStatus(), registrarLog()
+Publicado --> Revogado : revogar [motivoInformado] / atualizarStatus(), registrarLog()
+
+Revogado --> [*]
+Cancelado --> [*]
+Arquivado --> [*]
+
+@enduml

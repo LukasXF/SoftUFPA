@@ -1,0 +1,7 @@
+docs
+tests
+*.pdf
+*.db
+*.bat
+iniciar.py
+__pycache__

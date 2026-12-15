@@ -436,10 +436,10 @@ class AcervoDigital:
         coluna = "textoRestrito" if usuario.nivelAcesso in ("Gestor", "DPO") else "textoPublico"
         sql = "SELECT d.* FROM documento d JOIN indice i ON i.documento = d.id"
         parametros = ()
-        termo = normalizar(termo.strip())
-        if termo:
-            sql += " WHERE strpos(i.%s, ?) > 0" % coluna
-            parametros = (termo,)
+        palavras = normalizar(termo.strip()).split()  # cada palavra digitada precisa aparecer
+        if palavras:
+            sql += " WHERE " + " AND ".join("strpos(i.%s, ?) > 0" % coluna for _ in palavras)
+            parametros = tuple(palavras)
         linhas = db.execute(sql + " ORDER BY d.dataCriacao DESC, d.id DESC", parametros)
         return [Documento(l) for l in linhas.fetchall()]
 

@@ -193,6 +193,12 @@ class AcervoELgpd(Base):
         self.assertIn(doc.id, self.buscar("NOMEACAO"))
         self.assertIn(doc.id, self.buscar("fulano de tal"))
 
+    def test_rf07_busca_com_varias_palavras_em_qualquer_ordem(self):
+        doc = self.consolidada()
+        self.assertIn(doc.id, self.buscar("tal nomeacao"))          # fora de ordem
+        self.assertIn(doc.id, self.buscar("  Fulano   TAL "))       # espaços extras
+        self.assertNotIn(doc.id, self.buscar("fulano inexistente"))  # todas precisam aparecer
+
     def test_rf07_minuta_nao_aparece_no_acervo(self):
         doc = self.nova()
         self.salvar(doc)
